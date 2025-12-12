@@ -1,0 +1,7 @@
+- [ ] Move the new pasted image to `headspace-final-deliverables.png`
+- [ ] Update `Headspace.tsx`:
+    - [ ] Update "Final Deliverables" section to use `headspace-final-deliverables.png`
+    - [ ] Ensure the image is not cropped (use `object-contain` or adjust container)
+    - [ ] Add "7. What I Learned" section with the 5 bullet points provided
+    - [ ] Add "8. Credit & Transparency" section with the 4 bullet points provided
+    - [ ] Ensure consistent styling with previous sections
